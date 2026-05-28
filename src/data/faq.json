@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "¿Quiénes pueden acceder a los servicios del Centro de Negocios?",
+    "answer": "Micro, pequeñas y medianas empresas de las comunas de Santiago y Providencia, así como emprendedores con proyectos viables de crecimiento."
+  },
+  {
+    "id": 2,
+    "question": "¿Los servicios tienen costo?",
+    "answer": "Todos los servicios del Centro de Negocios Santiago son completamente gratuitos, financiados por SERCOTEC y el Ministerio de Economía."
+  },
+  {
+    "id": 3,
+    "question": "¿Cómo puedo agendar una asesoría?",
+    "answer": "Puedes agendar contactándonos por teléfono al +56 9 6209 5682, por WhatsApp, o completando el formulario de contacto en nuestra página web."
+  },
+  {
+    "id": 4,
+    "question": "¿Qué tipo de capacitaciones ofrecen?",
+    "answer": "Ofrecemos talleres en administración, finanzas, marketing digital, innovación, herramientas digitales, sustentabilidad y procesos de crecimiento empresarial."
+  },
+  {
+    "id": 5,
+    "question": "¿Puedo acceder a programas de financiamiento?",
+    "answer": "Sí, el Centro facilita la vinculación con programas de financiamiento público y privado, ayudándote a postular a subsidios y créditos para tu empresa."
+  }
+]

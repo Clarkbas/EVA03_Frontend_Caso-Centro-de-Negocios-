@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "María González",
+    "company": "Panadería El Sol",
+    "text": "El Centro de Negocios me ayudó a organizar las finanzas de mi panadería. Ahora tengo mayor claridad en mis costos y mis ganancias han aumentado un 30%.",
+    "rating": 5,
+    "initials": "MG"
+  },
+  {
+    "id": 2,
+    "name": "Carlos Rodríguez",
+    "company": "TechSolutions Chile",
+    "text": "Gracias a las capacitaciones en marketing digital, pude posicionarme en redes sociales y conseguir nuevos clientes. El acompañamiento fue personalizado y efectivo.",
+    "rating": 5,
+    "initials": "CR"
+  },
+  {
+    "id": 3,
+    "name": "Ana Morales",
+    "company": "Moda Sustentable",
+    "text": "Lo mejor fue la vinculación con redes de apoyo. Conecté con proveedores y conseguí financiamiento para expandir mi negocio de ropa sustentable.",
+    "rating": 4,
+    "initials": "AM"
+  },
+  {
+    "id": 4,
+    "name": "Roberto Silva",
+    "company": "Restaurante Sabor Local",
+    "text": "El diagnóstico inicial identifió problemas que no veía. El plan de mejora fue claro y el seguimiento continuo aseguró los resultados.",
+    "rating": 5,
+    "initials": "RS"
+  }
+]

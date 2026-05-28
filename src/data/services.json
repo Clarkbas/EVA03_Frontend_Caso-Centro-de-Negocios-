@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Acompañamiento Preventivo",
+    "description": "Asesorías periódicas para prolongar la vida útil de tu negocio y aumentar la productividad mediante diagnóstico temprano y planes de mejora continuos.",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop",
+    "serviceName": "acompanamiento-preventivo"
+  },
+  {
+    "id": 2,
+    "title": "Acompañamiento Correctivo",
+    "description": "Solución rápida y efectiva de dificultades que afectan la gestión o desarrollo de tu empresa, con recuperación de procesos críticos.",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop",
+    "serviceName": "acompanamiento-correctivo"
+  },
+  {
+    "id": 3,
+    "title": "Gestión de Negocios",
+    "description": "Orientación y capacitación en administración, finanzas, marketing digital e innovación. Incluye diagnósticos, planes de mejora y talleres especializados.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop",
+    "serviceName": "gestion-negocios"
+  },
+  {
+    "id": 4,
+    "title": "Eficiencia y Sostenibilidad",
+    "description": "Incorporación de herramientas digitales, optimización de procesos y estrategias de crecimiento con capacitaciones y asesorías técnicas.",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&h=250&q=80",
+    "serviceName": "eficiencia-sustentabilidad"
+  },
+  {
+    "id": 5,
+    "title": "Vinculación Empresarial",
+    "description": "Spacios de networking, articulación con instituciones públicas y privadas, y acceso a programas de financiamiento para tu empresa.",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=250&fit=crop",
+    "serviceName": "vinculacion-empresarial"
+  }
+]
